@@ -4,6 +4,19 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
+overrides:
+  '@intgetion/kit': github:theonyxiesss/intgetion-kit#v0.4.0
+  '@intgetion/taxonomy': github:theonyxiesss/intgetion-taxonomy#v0.3.1
+  '@intgetion/billing': github:theonyxiesss/intgetion-billing#v0.2.1
+  '@intgetion/users': github:theonyxiesss/intgetion-users#v0.1.2
+  '@intgetion/companies': github:theonyxiesss/intgetion-companies#v0.1.2
+  '@intgetion/contacts': github:theonyxiesss/intgetion-contacts#v0.1.1
+  '@intgetion/candidates': github:theonyxiesss/intgetion-candidates#v0.1.2
+  '@intgetion/jobs': github:theonyxiesss/intgetion-jobs#v0.1.4
+  '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.2
+  '@intgetion/ingestion': github:theonyxiesss/intgetion-ingestion#v0.2.1
+  '@intgetion/matching': github:theonyxiesss/intgetion-matching#v0.2.1
+
 importers:
 
   .:
@@ -13,7 +26,10 @@ importers:
         version: 0.15.31(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
       '@hookform/resolvers':
         specifier: ^5.9.1
-        version: 5.9.1(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.5)
+        version: 5.9.1(@standard-schema/spec@1.1.0)(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.5)
+      '@intgetion/kit':
+        specifier: github:theonyxiesss/intgetion-kit#v0.4.0
+        version: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
       '@modelcontextprotocol/server':
         specifier: 2.3.1
         version: 2.3.1
@@ -638,6 +654,15 @@ packages:
     engines: {node: '>=20.9.0'}
     cpu: [x64]
     os: [win32]
+
+  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2':
+    resolution: {gitHosted: true, integrity: sha512-yYfKWTku1llz6DTwjQE64VEWzCWtdpW7j5MIyM6ii7mcmjGpIG7v/kUUyChAdXbPFZdTKpQmghhEvRKRfKzx2Q==, tarball: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2}
+    version: 0.4.0
+    peerDependencies:
+      drizzle-orm: ^0.45.3
+      next: ^16.3.8
+      pino: 10.4.0
+      postgres: ^3.4.9
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -5754,13 +5779,6 @@ snapshots:
       '@standard-schema/spec': 1.1.0
       zod: 4.6.5
 
-  '@hookform/resolvers@5.9.1(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.5)':
-    dependencies:
-      '@standard-schema/utils': 0.3.0
-      react-hook-form: 7.89.0(@types/react@19.3.0)(react@19.2.8)
-    optionalDependencies:
-      zod: 4.6.5
-
   '@humanfs/core@0.19.2':
     dependencies:
       '@humanfs/types': 0.15.0
@@ -5882,6 +5900,13 @@ snapshots:
 
   '@img/sharp-win32-x64@0.35.5':
     optional: true
+
+  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)':
+    dependencies:
+      drizzle-orm: 0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9)
+      next: 16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)
+      pino: 10.4.0
+      postgres: 3.4.9
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:

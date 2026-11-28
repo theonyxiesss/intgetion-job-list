@@ -30,6 +30,7 @@
   "dependencies": {
     "@assistant-ui/react": "^0.15.31",
     "@hookform/resolvers": "^5.9.1",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
     "@modelcontextprotocol/server": "2.3.1",
     "@reown/appkit": "1.8.19",
     "@supabase/ssr": "^0.12.7",
@@ -73,5 +74,20 @@
   "packageManager": "pnpm@10.34.6",
   "engines": {
     "node": ">=20.9.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
+      "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.1",
+      "@intgetion/billing": "github:theonyxiesss/intgetion-billing#v0.2.1",
+      "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.2",
+      "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.2",
+      "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.1",
+      "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
+      "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.4",
+      "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.2",
+      "@intgetion/ingestion": "github:theonyxiesss/intgetion-ingestion#v0.2.1",
+      "@intgetion/matching": "github:theonyxiesss/intgetion-matching#v0.2.1"
+    }
   }
 }
