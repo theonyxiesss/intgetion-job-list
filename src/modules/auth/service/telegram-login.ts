@@ -25,7 +25,7 @@ import {
   TELEGRAM_LOGIN_TTL_SECONDS,
 } from "./telegram";
 import * as challenges from "../repo/telegram-login";
-import { toAppLocale } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
   TG_WAIT_COOKIE,
   type TelegramWaitPurpose,

@@ -10,7 +10,7 @@ import {
 } from "../score/components";
 import { NoopSemanticProvider, type SemanticProvider } from "../score/semantic";
 import { candidate, job, NOW } from "./builders";
-import type { FxRate } from "@intgetion/kit";
+import type { FxRate } from "@intgetion/kit/money";
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 

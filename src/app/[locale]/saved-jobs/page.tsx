@@ -10,7 +10,7 @@ import { CompanyMarkFor } from "@/components/ui/company-mark";
 import { JobCard } from "@/components/ui/job-card";
 import { Link } from "@/i18n/navigation";
 import { localePrefix } from "@/i18n/paths";
-import { intlLocale } from "@intgetion/kit";
+import { intlLocale } from "@intgetion/kit/locale";
 
 export const dynamic = "force-dynamic";
 

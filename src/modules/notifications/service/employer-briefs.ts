@@ -1,7 +1,7 @@
 import { sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { messagesFor } from "@/i18n/messages";
-import { toAppLocale } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import type { AppLocale } from "@/i18n/routing";
 import { logger } from "@/lib/logger";
 import { NOTIFICATION_PAYLOAD_SCHEMAS } from "../lib/catalog";

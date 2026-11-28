@@ -17,7 +17,7 @@ import {
   currencyExponent,
   type FxRate,
   type SalaryAmount,
-} from "@intgetion/kit";
+} from "@intgetion/kit/money";
 
 function salary(
   amountMinor: bigint,

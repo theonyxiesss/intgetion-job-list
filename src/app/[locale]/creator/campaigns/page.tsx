@@ -3,7 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { redirect } from "@/i18n/navigation";
 import { Container, PageHeader } from "@/components/ui/container";
 import { Link } from "@/i18n/navigation";
-import { formatMinor } from "@intgetion/kit";
+import { formatMinor } from "@intgetion/kit/money";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getCurrentUser } from "@/modules/auth/service";
 import { listOpenCampaigns } from "@/modules/ugc/service";

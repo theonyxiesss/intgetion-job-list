@@ -1,6 +1,6 @@
 import { sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
-import { toAppLocale } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 
 export type SavedSearch = {
   id: string;

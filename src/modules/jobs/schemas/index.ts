@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { publicHttpUrl } from "@/lib/company-mark";
-import { isValidTimeZone } from "@intgetion/kit";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 import {
   EMPLOYMENT_TYPES,
   MAX_JOB_PERKS,

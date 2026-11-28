@@ -3,7 +3,7 @@
  * the card shows, frozen at enqueue time, so the dispatcher renders without
  * another query. Salary is formatted here, in the recipient's locale.
  */
-import { formatMoneyDto, type MoneyDto } from "@intgetion/kit";
+import { formatMoneyDto, type MoneyDto } from "@intgetion/kit/money";
 import type { AppLocale } from "@/i18n/routing";
 
 export type EmailJobPayload = {

@@ -1,4 +1,5 @@
-import { formatMoneyDto, intlLocale } from "@intgetion/kit";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { siteUrl } from "@/lib/supabase/env";
 import { canSyndicateJob } from "@/config/import-sources";
 import { PRODUCT_NAME } from "@/config/product";

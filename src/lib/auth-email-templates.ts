@@ -5,7 +5,7 @@ import fr from "@/messages/fr.json";
 import it from "@/messages/it.json";
 import ptBR from "@/messages/pt-BR.json";
 import ru from "@/messages/ru.json";
-import { raw, renderEmailLayout } from "@intgetion/kit";
+import { raw, renderEmailLayout } from "@intgetion/kit/email-html";
 
 /**
  * Auth emails stay with Supabase Auth (D7): it owns the tokens, the links

@@ -2,7 +2,7 @@ import { sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { logger } from "@/lib/logger";
 import { messagesFor } from "@/i18n/messages";
-import { toAppLocale } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
   BRIEF_SLOT_IDS,
   dueSlotDate,

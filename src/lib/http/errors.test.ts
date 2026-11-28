@@ -5,7 +5,7 @@ import {
   HttpError,
   httpErrorResponse,
   notFound,
-} from "@intgetion/kit";
+} from "@intgetion/kit/errors";
 
 describe("http errors", () => {
   it("uses 404 for an object the caller must not see", async () => {

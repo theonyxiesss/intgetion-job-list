@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { raw, renderEmailLayout } from "@intgetion/kit";
+import { raw, renderEmailLayout } from "@intgetion/kit/email-html";
 
 const origin = "https://intgetion.com";
 

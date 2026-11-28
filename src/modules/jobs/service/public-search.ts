@@ -6,8 +6,8 @@ import {
   jobSalaryReference,
   toMoneyDto,
   type FxRate,
-  workHoursOverlap,
-} from "@intgetion/kit";
+} from "@intgetion/kit/money";
+import { workHoursOverlap } from "@intgetion/kit/tz";
 import { promotedHireJobIds } from "@/modules/billing/service";
 import * as repo from "../repo/public-search-repo";
 import type { JobSearchQuery } from "../schemas/search";

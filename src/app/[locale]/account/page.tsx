@@ -27,7 +27,8 @@ import { SharedProfileForm } from "@/modules/users/ui/shared-profile-form";
 import { requireSettingsUser } from "../settings/require-settings-user";
 import { flags } from "@/config/flags";
 import { Link } from "@/i18n/navigation";
-import { formatMoneyDto, intlLocale } from "@intgetion/kit";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import {
   getSellerRecord,
   listPublicReviews,

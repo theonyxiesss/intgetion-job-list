@@ -12,7 +12,7 @@ import {
   type LLMMessage,
   type LLMProvider,
 } from "@/lib/llm";
-import { isValidTimeZone } from "@intgetion/kit";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 import {
   candidatePatchInput,
   type CandidatePatch,

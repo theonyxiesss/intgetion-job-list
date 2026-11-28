@@ -15,7 +15,7 @@ import { getCurrentUser } from "@/modules/auth/service";
 import { toJobDto } from "@/modules/jobs/api/dto";
 import { findOwnedJob } from "@/modules/jobs/service";
 import { listJobCandidateCards } from "@/modules/notifications/service";
-import { toAppLocale } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import { JobActions } from "@/modules/jobs/ui/job-actions";
 import { EmployerJobTabs } from "./job-tabs";
 import { localePrefix } from "@/i18n/paths";

@@ -1,7 +1,7 @@
 import { messagesFor } from "@/i18n/messages";
 import { localePrefix } from "@/i18n/paths";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
-  toAppLocale,
   isTelegramOrderAction,
   readTelegramAction,
   signTelegramAction,

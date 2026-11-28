@@ -9,8 +9,8 @@ import {
   type SalaryPeriod,
   currencyExponent,
   toMoneyDto,
-  type TelegramSender,
-} from "@intgetion/kit";
+} from "@intgetion/kit/money";
+import { type TelegramSender } from "@intgetion/kit";
 
 /** This file's applied_at is the watermark (D341). */
 export const JOBS_ALERT_MIGRATION = "0033_jobs_alert.sql";

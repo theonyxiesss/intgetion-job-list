@@ -1,4 +1,5 @@
-import { renderEmailLayout, toAppLocale } from "@intgetion/kit";
+import { renderEmailLayout } from "@intgetion/kit/email-html";
+import { toAppLocale } from "@intgetion/kit/locale";
 import type { AppLocale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/supabase/env";
 import { messagesFor } from "@/i18n/messages";

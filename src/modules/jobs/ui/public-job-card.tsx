@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { sectorsForCard } from "@/config/markers";
-import { formatMoneyDto, intlLocale } from "@intgetion/kit";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { Badge } from "@/components/ui/badge";
 import { CompanyMarkFor } from "@/components/ui/company-mark";
 import { JobCard } from "@/components/ui/job-card";

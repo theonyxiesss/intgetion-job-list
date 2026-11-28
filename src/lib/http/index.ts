@@ -8,8 +8,8 @@ export {
   rateLimited,
   unauthenticated,
   validationError,
-} from "@intgetion/kit";
-export type { ErrorBody, ErrorCode } from "@intgetion/kit";
+} from "@intgetion/kit/errors";
+export type { ErrorBody, ErrorCode } from "@intgetion/kit/errors";
 export { readJson, readQuery, toErrorResponse } from "./handler";
 export {
   payloadTooLarge,

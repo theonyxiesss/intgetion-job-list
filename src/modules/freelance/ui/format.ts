@@ -1,9 +1,6 @@
-import {
-  intlLocale,
-  formatMinor,
-  isValidTimeZone,
-  timeZoneOffsetMinutes,
-} from "@intgetion/kit";
+import { intlLocale } from "@intgetion/kit/locale";
+import { formatMinor } from "@intgetion/kit/money";
+import { isValidTimeZone, timeZoneOffsetMinutes } from "@intgetion/kit/tz";
 
 /** "$450", "$450.50" in the reader's language. */
 export function formatUsd(minor: bigint, locale: string): string {

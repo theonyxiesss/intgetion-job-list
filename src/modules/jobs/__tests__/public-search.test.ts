@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { workHoursOverlap } from "@intgetion/kit";
+import { workHoursOverlap } from "@intgetion/kit/tz";
 import { parseEcbCsv } from "../service/fx-rates";
 import {
   cursorDecode,

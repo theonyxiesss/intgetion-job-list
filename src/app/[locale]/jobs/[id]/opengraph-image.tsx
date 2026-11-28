@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 import { getTranslations } from "next-intl/server";
-import { formatMoneyDto, intlLocale } from "@intgetion/kit";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { cachedJobForPublic } from "@/modules/public-cache";
 import {
   OG_COLORS,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createLogger, describeError, logger, scrubText } from "./logger";
-import { normalizeRequestId } from "@intgetion/kit";
+import { normalizeRequestId } from "@intgetion/kit/request-id";
 
 describe("scrubText (18.1: no PII in logs)", () => {
   it("masks emails, phones, bearer tokens and connection strings", () => {

@@ -1,4 +1,4 @@
-import { formatMoneyDto } from "@intgetion/kit";
+import { formatMoneyDto } from "@intgetion/kit/money";
 import { wrapUntrusted } from "@/lib/llm";
 import { publicJobText } from "@/lib/public-job-text";
 import { listOwnApplications } from "@/modules/applications/service";

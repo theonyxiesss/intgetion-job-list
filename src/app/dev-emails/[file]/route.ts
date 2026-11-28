@@ -4,7 +4,7 @@ import {
   authTemplatePreview,
   type AuthTemplateKind,
 } from "@/lib/auth-email-templates";
-import { siteEmailHtml } from "@intgetion/kit";
+import { siteEmailHtml } from "@intgetion/kit/email-html";
 import { renderEmail, toEmailJob } from "@/modules/notifications/service";
 
 /**

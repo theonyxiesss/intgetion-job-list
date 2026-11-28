@@ -1,7 +1,8 @@
 import { sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { logger } from "@/lib/logger";
-import { type TelegramSender, toAppLocale } from "@intgetion/kit";
+import { type TelegramSender } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
   isNotificationType,
   resolveDelivery,

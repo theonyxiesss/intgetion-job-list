@@ -8,7 +8,7 @@ import type {
   JobForScoring,
   ScoringContext,
 } from "./types";
-import { workHoursOverlap } from "@intgetion/kit";
+import { workHoursOverlap } from "@intgetion/kit/tz";
 
 export type HardFilterReason =
   | "work_format"

@@ -9,7 +9,7 @@ import { OrderCard } from "@/components/ui/order-card";
 import { Stat, StatRow } from "@/components/ui/stat";
 import { RouteMessages } from "@/components/shell/route-messages";
 import { flags } from "@/config/flags";
-import { intlLocale } from "@intgetion/kit";
+import { intlLocale } from "@intgetion/kit/locale";
 import { usdText } from "@/lib/calc";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getCurrentUser } from "@/modules/auth/service";
