@@ -9,6 +9,7 @@
     "lint": "eslint . --max-warnings 0",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "check:modules": "node scripts/check-module-copies.mjs",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "eval": "vitest run src/modules/bot/__tests__/eval-ci.test.ts",
