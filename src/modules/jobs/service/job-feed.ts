@@ -1,11 +1,10 @@
-import { formatMoneyDto } from "@/lib/money";
+import { formatMoneyDto, intlLocale } from "@intgetion/kit";
 import { siteUrl } from "@/lib/supabase/env";
 import { canSyndicateJob } from "@/config/import-sources";
 import { PRODUCT_NAME } from "@/config/product";
 import type { JobSearchQuery } from "../schemas/search";
 import { searchJobs } from "./public-search";
 import { buildRss, type RssChannel } from "./rss";
-import { intlLocale } from "@/i18n/locale";
 
 /** Last 50 published jobs for an RSS channel. No personalization. */
 export async function renderJobFeed(

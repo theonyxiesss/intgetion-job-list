@@ -20,7 +20,7 @@ import {
 } from "@/lib/llm";
 import { logger } from "@/lib/logger";
 import type { PageSection } from "@/config/page-sections";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit";
 import {
   botMessageBucket,
   enforceRateLimit,

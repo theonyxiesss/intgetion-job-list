@@ -5,7 +5,7 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  '@intgetion/kit': github:theonyxiesss/intgetion-kit#v0.4.0
+  '@intgetion/kit': github:theonyxiesss/intgetion-kit#v0.4.1
   '@intgetion/taxonomy': github:theonyxiesss/intgetion-taxonomy#v0.3.1
   '@intgetion/billing': github:theonyxiesss/intgetion-billing#v0.2.1
   '@intgetion/users': github:theonyxiesss/intgetion-users#v0.1.2
@@ -28,8 +28,8 @@ importers:
         specifier: ^5.9.1
         version: 5.9.1(@standard-schema/spec@1.1.0)(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.5)
       '@intgetion/kit':
-        specifier: github:theonyxiesss/intgetion-kit#v0.4.0
-        version: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
+        specifier: github:theonyxiesss/intgetion-kit#v0.4.1
+        version: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/4c28986edbd7df2bbcc930e604db7b59889572da(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
       '@modelcontextprotocol/server':
         specifier: 2.3.1
         version: 2.3.1
@@ -655,9 +655,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2':
-    resolution: {gitHosted: true, integrity: sha512-yYfKWTku1llz6DTwjQE64VEWzCWtdpW7j5MIyM6ii7mcmjGpIG7v/kUUyChAdXbPFZdTKpQmghhEvRKRfKzx2Q==, tarball: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2}
-    version: 0.4.0
+  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/4c28986edbd7df2bbcc930e604db7b59889572da':
+    resolution: {gitHosted: true, integrity: sha512-sJ0XdV28yYL+p5COdUT2nei/vio4NuKpdhfiKSC+lpB/pVnILbAxlby63DuEMbMeg86fkvR3CPI4LK0EaxTXDQ==, tarball: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/4c28986edbd7df2bbcc930e604db7b59889572da}
+    version: 0.4.1
     peerDependencies:
       drizzle-orm: ^0.45.3
       next: ^16.3.8
@@ -5901,7 +5901,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/ddefe10356d249aae10df092f9c0da8ab47891a2(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)':
+  '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/4c28986edbd7df2bbcc930e604db7b59889572da(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)':
     dependencies:
       drizzle-orm: 0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9)
       next: 16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8)

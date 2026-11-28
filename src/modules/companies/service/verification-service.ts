@@ -4,7 +4,7 @@ import { recordAudit } from "@/lib/audit";
 import { forbidden, HttpError, notFound } from "@/lib/http";
 import { logger } from "@/lib/logger";
 import { enforceRateLimit } from "@/lib/rate-limit";
-import { siteEmailHtml } from "@/lib/email-html";
+import { siteEmailHtml, toAppLocale } from "@intgetion/kit";
 import { siteUrl } from "@/lib/supabase/env";
 import { messagesFor } from "@/i18n/messages";
 import type { CurrentUser } from "@/modules/auth/service";
@@ -23,7 +23,6 @@ import {
   type VerificationMethod,
 } from "./verification-rules";
 import { localePrefix } from "@/i18n/paths";
-import { toAppLocale } from "@/i18n/locale";
 
 /** Sends the corporate-email link; false when no provider is configured. */
 export type VerificationMailer = (message: {

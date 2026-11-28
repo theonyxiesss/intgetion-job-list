@@ -6,7 +6,7 @@ import { Container, PageHeader } from "@/components/ui/container";
 import { ButtonLink } from "@/components/ui/button";
 import { Icon } from "@/components/ui/icon";
 import { HttpError } from "@/lib/http";
-import { formatMinor } from "@/lib/money";
+import { formatMinor } from "@intgetion/kit";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getCurrentUser } from "@/modules/auth/service";
 import {

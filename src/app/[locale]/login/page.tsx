@@ -13,7 +13,7 @@ import {
 } from "@/components/auth/social-sign-in-stubs";
 import { flags } from "@/config/flags";
 import { Link } from "@/i18n/navigation";
-import { isRequestId } from "@/lib/request-id";
+import { isRequestId } from "@intgetion/kit";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
 import { getCurrentUser } from "@/modules/auth/service";
 

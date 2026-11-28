@@ -8,7 +8,7 @@ import { Container } from "@/components/ui/container";
 import { navBack } from "@/components/ui/page-transition";
 import { Stat, StatRow } from "@/components/ui/stat";
 import { Link } from "@/i18n/navigation";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale } from "@intgetion/kit";
 import { publicHttpUrl } from "@/lib/company-mark";
 import { HttpError } from "@/lib/http";
 import { clientIp } from "@/lib/request-ip";

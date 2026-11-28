@@ -1,9 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { routing } from "@/i18n/routing";
-import {
-  readTelegramAction,
-  telegramActionSecret,
-} from "@/lib/telegram-actions";
+import { readTelegramAction, telegramActionSecret } from "@intgetion/kit";
 import {
   fillTemplate,
   renderEmail,

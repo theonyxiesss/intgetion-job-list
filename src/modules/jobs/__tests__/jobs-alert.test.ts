@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import { describe, expect, it, vi } from "vitest";
-import type { TelegramSender } from "@/lib/telegram-bot";
+import type { TelegramSender } from "@intgetion/kit";
 import {
   isIntgetionHost,
   isJobsAlertCandidate,

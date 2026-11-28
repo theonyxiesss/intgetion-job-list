@@ -3,8 +3,11 @@ import { z } from "zod";
 import { HttpError, notFound } from "@/lib/http";
 import { wrapUntrusted } from "@/lib/llm";
 import { logger } from "@/lib/logger";
-import type { TelegramSender } from "@/lib/telegram-bot";
-import { isValidTimeZone, localToUtc } from "@/lib/tz";
+import {
+  type TelegramSender,
+  isValidTimeZone,
+  localToUtc,
+} from "@intgetion/kit";
 import { messagesFor } from "@/i18n/messages";
 import { getOwnCandidate } from "@/modules/candidates/service";
 import * as repo from "../repo/reminder-repo";

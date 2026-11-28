@@ -5,8 +5,8 @@ import {
   type SalaryAmount,
   type SalaryBasis,
   type SalaryPeriod,
-} from "@/lib/money";
-import { workHoursOverlap } from "@/lib/tz";
+  workHoursOverlap,
+} from "@intgetion/kit";
 
 /**
  * One vacancy the assistant may show. Fields the public job already has.

@@ -2,7 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Container, PageHeader } from "@/components/ui/container";
 import { requireAdminPage } from "@/components/admin/admin-page";
 import { Link } from "@/i18n/navigation";
-import { formatMinor } from "@/lib/money";
+import { formatMinor } from "@intgetion/kit";
 import { listMoneyLedger, type LedgerView } from "@/modules/ugc/service";
 
 export const dynamic = "force-dynamic";

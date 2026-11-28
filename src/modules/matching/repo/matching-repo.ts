@@ -17,7 +17,7 @@ import {
   userJobFeedback,
   userProfiles,
 } from "@/db/schema";
-import type { FxRate } from "@/lib/money";
+import type { FxRate } from "@intgetion/kit";
 import { factsForMatching } from "../service/shared-facts";
 import type { ExplainEntry } from "../score/types";
 import type {

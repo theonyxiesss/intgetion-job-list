@@ -166,7 +166,7 @@ describe("Spoki blocks in the chat (D523)", () => {
   });
 
   it("reports a failed tool without exposing its arguments or error details", async () => {
-    const { HttpError } = await import("@/lib/http/errors");
+    const { HttpError } = await import("@intgetion/kit");
     runToolMock.mockRejectedValue(
       new HttpError(422, "VALIDATION_ERROR", "private details"),
     );

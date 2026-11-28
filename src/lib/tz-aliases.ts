@@ -1,4 +1,4 @@
-import { isValidTimeZone } from "./tz";
+import { isValidTimeZone } from "@intgetion/kit";
 
 /**
  * Abbreviations that name one zone unambiguously (13.2). Ambiguous ones

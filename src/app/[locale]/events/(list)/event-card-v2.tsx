@@ -1,7 +1,7 @@
 // v2 (UI_V2) event card; the module card stays as it is (frozen module).
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale } from "@intgetion/kit";
 import type { PublicEvent } from "@/modules/events/service";
 import { eventDateRange } from "@/modules/events/service";
 import { isoDay } from "@/modules/events/service/format";

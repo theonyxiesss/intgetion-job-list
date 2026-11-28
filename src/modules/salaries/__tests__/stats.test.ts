@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import type { FxRate } from "@/lib/money";
+import type { FxRate } from "@intgetion/kit";
 import {
   buildSkillStats,
   MIN_JOBS_PER_SKILL,

@@ -16,8 +16,7 @@ import {
   freelancePriceRange,
   SERVICE_DRAFT_REQUIRED,
 } from "@/modules/freelance/service";
-import { intlLocale } from "@/i18n/locale";
-import { formatMoneyDto } from "@/lib/money";
+import { intlLocale, formatMoneyDto } from "@intgetion/kit";
 import {
   JOB_DRAFT_REQUIRED,
   listPublicJobsByIds,

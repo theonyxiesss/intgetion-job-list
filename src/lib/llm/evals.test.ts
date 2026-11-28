@@ -2,7 +2,7 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { expandCatalog } from "@/db/seed/skills";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit";
 import {
   adversarialCase,
   ATTACK_TYPES,

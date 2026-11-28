@@ -9,7 +9,7 @@ import { senderFromEnv, type EmailSender } from "./email-sender";
 import { notificationPath, renderEmail, templateValues } from "./render";
 import { unsubscribeUrl } from "./notify";
 import { deleteReadOlderThan } from "../repo/notifications";
-import { toAppLocale } from "@/i18n/locale";
+import { toAppLocale } from "@intgetion/kit";
 
 const BATCH = 50;
 const RETENTION_MS = 90 * 24 * 60 * 60 * 1000;

@@ -4,9 +4,13 @@ import {
   SYNDICATED_IMPORT_SOURCES,
 } from "@/config/import-sources";
 import { getDb } from "@/db/client";
-import type { SalaryBasis, SalaryPeriod } from "@/lib/money";
-import { currencyExponent, toMoneyDto } from "@/lib/money";
-import type { TelegramSender } from "@/lib/telegram-bot";
+import {
+  type SalaryBasis,
+  type SalaryPeriod,
+  currencyExponent,
+  toMoneyDto,
+  type TelegramSender,
+} from "@intgetion/kit";
 
 /** This file's applied_at is the watermark (D341). */
 export const JOBS_ALERT_MIGRATION = "0033_jobs_alert.sql";

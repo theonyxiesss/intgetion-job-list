@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit";
 import {
   CATALOG_TAGS,
   catalogTag,

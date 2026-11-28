@@ -6,7 +6,7 @@ import {
   SECTORS,
   SENIORITY_LEVELS,
 } from "@/config/markers";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit";
 
 const csv = (schema: z.ZodType<string>) =>
   z.preprocess(

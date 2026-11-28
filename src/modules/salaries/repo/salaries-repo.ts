@@ -1,7 +1,7 @@
 import { and, eq, gte, inArray, isNotNull, or, sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { companies, fxRates, jobSkills, jobs, skills } from "@/db/schema";
-import type { FxRate } from "@/lib/money";
+import type { FxRate } from "@intgetion/kit";
 import { WINDOW_DAYS, type SalarySample } from "../service/stats";
 
 /**

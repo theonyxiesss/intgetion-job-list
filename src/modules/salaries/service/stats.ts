@@ -4,7 +4,7 @@ import {
   type FxRate,
   type SalaryBasis,
   type SalaryPeriod,
-} from "@/lib/money";
+} from "@intgetion/kit";
 
 /** A skill page shows numbers only from this many comparable jobs (D260). */
 export const MIN_JOBS_PER_SKILL = 10;

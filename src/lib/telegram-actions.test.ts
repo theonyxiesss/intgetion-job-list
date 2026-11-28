@@ -4,7 +4,7 @@ import {
   readTelegramAction,
   signTelegramAction,
   telegramActionSecret,
-} from "./telegram-actions";
+} from "@intgetion/kit";
 
 const secret = telegramActionSecret("123:test-token");
 const orderId = "11111111-2222-4333-8444-555555555555";

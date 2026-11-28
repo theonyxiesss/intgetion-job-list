@@ -4,9 +4,8 @@ import { useLocale, useTranslations } from "next-intl";
 import { Badge } from "@/components/ui/badge";
 import { CompanyMark } from "@/components/ui/company-mark";
 import { JobCard, type JobCardStat } from "@/components/ui/job-card";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale, formatMoneyDto, type MoneyDto } from "@intgetion/kit";
 import { companyLogoSrc } from "@/lib/company-mark";
-import { formatMoneyDto, type MoneyDto } from "@/lib/money";
 
 type ExplainLine = {
   detail: { key: string; params: Record<string, string | number> };

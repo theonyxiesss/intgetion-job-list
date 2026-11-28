@@ -3,7 +3,7 @@ import { Suspense } from "react";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { OrderCard } from "@/components/ui/order-card";
 import { Link } from "@/i18n/navigation";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale } from "@intgetion/kit";
 import { ORDER_STEPS } from "@/lib/order-stage";
 import { RouteMessages } from "@/components/shell/route-messages";
 import {
