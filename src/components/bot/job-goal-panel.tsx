@@ -2,7 +2,7 @@
 
 import { useId, useState, type FormEvent } from "react";
 import { useTranslations } from "next-intl";
-import { JOB_CATEGORIES } from "@/config/markers";
+import { JOB_CATEGORIES } from "@intgetion/taxonomy/catalog";
 import { Button } from "@/components/ui/button";
 import type { JobGoal, JobGoalFilters } from "@/modules/bot/service/job-goal";
 
