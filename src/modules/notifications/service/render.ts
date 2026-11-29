@@ -1,9 +1,14 @@
-import { renderEmailLayout, type EmailJobCard } from "@/lib/email-html";
+import {
+  renderEmailLayout,
+  type EmailJobCard,
+} from "@intgetion/kit/email-html";
+import {
+  type TelegramCallbackButton,
+  signTelegramAction,
+} from "@intgetion/kit";
 import { messagesFor, type Messages } from "@/i18n/messages";
 import { localePrefix } from "@/i18n/paths";
 import type { AppLocale } from "@/i18n/routing";
-import type { TelegramCallbackButton } from "@/lib/telegram-bot";
-import { signTelegramAction } from "@/lib/telegram-actions";
 import { NOTIFICATION_CATALOG, type NotificationType } from "../lib/catalog";
 import type { EmailJobPayload } from "../lib/email-jobs";
 

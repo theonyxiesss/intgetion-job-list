@@ -3,7 +3,7 @@
  * Plain objects only — 2B/3B/4B will assemble them from the database; the
  * scoring functions never touch SQL, queues or UI.
  */
-import type { FxRate, SalaryBasis, SalaryPeriod } from "@/lib/money";
+import type { FxRate, SalaryBasis, SalaryPeriod } from "@intgetion/kit/money";
 
 export type WorkFormat = "remote" | "hybrid" | "onsite";
 export type EmploymentType =

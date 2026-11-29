@@ -3,7 +3,7 @@
  * mornings instead of one per personal time zone. Pure functions; the cron
  * in service/morning-briefs.ts reads the slots from the database.
  */
-import { localToUtc, timeZoneOffsetMinutes } from "@/lib/tz";
+import { localToUtc, timeZoneOffsetMinutes } from "@intgetion/kit/tz";
 
 export const BRIEF_SLOT_IDS = ["americas", "europe", "cis"] as const;
 export type BriefSlotId = (typeof BRIEF_SLOT_IDS)[number];

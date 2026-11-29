@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 
 export const SHARED_LANGUAGE_LEVELS = [
   "A1",

@@ -4,7 +4,7 @@
  * per 24 hours (instant math, so DST shifts push the digest by a day rather
  * than violating the interval), shown only for matches with score ≥ 0.65.
  */
-import { localToUtc, timeZoneOffsetMinutes } from "@/lib/tz";
+import { localToUtc, timeZoneOffsetMinutes } from "@intgetion/kit/tz";
 import type { NotificationChannel, NotificationType } from "./catalog";
 import { resolveDelivery } from "./catalog";
 

@@ -1,4 +1,4 @@
-import { HttpError, validationError } from "./errors";
+import { HttpError, validationError } from "@intgetion/kit/errors";
 
 /** 413 when a request body is larger than the route accepts (D47). */
 export function payloadTooLarge(maxBytes: number): HttpError {

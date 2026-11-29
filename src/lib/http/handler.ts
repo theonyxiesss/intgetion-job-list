@@ -1,6 +1,10 @@
 import { z } from "zod";
 import { reportError } from "@/lib/logger";
-import { HttpError, httpErrorResponse, validationError } from "./errors";
+import {
+  HttpError,
+  httpErrorResponse,
+  validationError,
+} from "@intgetion/kit/errors";
 
 /** Parses a JSON body with a zod schema; bad JSON and bad shape are both 400. */
 export async function readJson<T extends z.ZodType>(

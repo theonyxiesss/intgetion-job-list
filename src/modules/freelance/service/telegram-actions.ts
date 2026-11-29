@@ -1,17 +1,17 @@
 import { messagesFor } from "@/i18n/messages";
 import { localePrefix } from "@/i18n/paths";
-import { toAppLocale } from "@/i18n/locale";
-import type { AppLocale } from "@/i18n/routing";
-import { HttpError } from "@/lib/http";
-import { logger } from "@/lib/logger";
-import { enforceRateLimit } from "@/lib/rate-limit";
-import { siteUrl } from "@/lib/supabase/env";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
   isTelegramOrderAction,
   readTelegramAction,
   signTelegramAction,
   telegramActionSecret,
-} from "@/lib/telegram-actions";
+} from "@intgetion/kit";
+import type { AppLocale } from "@/i18n/routing";
+import { HttpError } from "@/lib/http";
+import { logger } from "@/lib/logger";
+import { enforceRateLimit } from "@/lib/rate-limit";
+import { siteUrl } from "@/lib/supabase/env";
 import {
   answerTelegramCallback,
   sendTelegramLinks,

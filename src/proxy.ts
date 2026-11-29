@@ -9,7 +9,10 @@ import {
 } from "./admin/host";
 import { LOCALE_COOKIE, LOCALE_COOKIE_MAX_AGE, routing } from "./i18n/routing";
 import { isAllowedOrigin, needsOriginCheck } from "./lib/origin";
-import { normalizeRequestId, REQUEST_ID_HEADER } from "./lib/request-id";
+import {
+  normalizeRequestId,
+  REQUEST_ID_HEADER,
+} from "@intgetion/kit/request-id";
 import { embedOriginForPath } from "./lib/embedded-sites";
 import {
   buildCsp,

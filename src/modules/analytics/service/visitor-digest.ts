@@ -1,6 +1,6 @@
 import { messagesFor } from "@/i18n/messages";
 import { hit, rateKey, rateRules } from "@/lib/rate-limit";
-import type { TelegramSender } from "@/lib/telegram-bot";
+import type { TelegramSender } from "@intgetion/kit";
 import * as repo from "../repo/analytics-repo";
 
 const HOUR_MS = 60 * 60 * 1000;

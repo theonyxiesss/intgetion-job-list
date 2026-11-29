@@ -6,7 +6,7 @@ import { ButtonLink } from "@/components/ui/button";
 import { RouteMessages } from "@/components/shell/route-messages";
 import { HttpError } from "@/lib/http";
 import { createSupabaseServerClient } from "@/lib/supabase/server";
-import { formatMinor } from "@/lib/money";
+import { formatMinor } from "@intgetion/kit/money";
 import { getCurrentUser } from "@/modules/auth/service";
 import {
   getUgcRoom,

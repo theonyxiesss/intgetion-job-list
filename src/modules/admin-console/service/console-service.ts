@@ -16,7 +16,7 @@ import { recordAudit } from "@/lib/audit";
 import { HttpError, errorCodes, notFound } from "@/lib/http";
 import { privacyHash } from "@/lib/privacy-hash";
 import { clientIp } from "@/lib/request-ip";
-import { REQUEST_ID_HEADER } from "@/lib/request-id";
+import { REQUEST_ID_HEADER } from "@intgetion/kit/request-id";
 import { logger } from "@/lib/logger";
 import { getAuthUserEmail } from "@/lib/supabase/admin";
 import {

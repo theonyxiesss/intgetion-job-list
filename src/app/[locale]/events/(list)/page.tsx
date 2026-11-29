@@ -11,7 +11,7 @@ import { Input, Select } from "@/components/ui/input";
 import { Tag } from "@/components/ui/badge";
 import { navForward } from "@/components/ui/page-transition";
 import { Link } from "@/i18n/navigation";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale } from "@intgetion/kit/locale";
 import { localePrefix } from "@/i18n/paths";
 import {
   listEventCountries,

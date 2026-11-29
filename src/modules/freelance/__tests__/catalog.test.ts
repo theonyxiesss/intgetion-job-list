@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { formatMinor } from "@/lib/money";
+import { formatMinor } from "@intgetion/kit/money";
 import { shortName } from "@/modules/candidates/service";
 import { parseFreelanceSearch } from "../schemas/search";
 import { isMissingFreelanceTable } from "../service/catalog";

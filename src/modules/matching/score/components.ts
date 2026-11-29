@@ -10,8 +10,8 @@ import {
   salaryScore,
   type FxRate,
   type SalaryAmount,
-} from "@/lib/money";
-import { workHoursOverlap } from "@/lib/tz";
+} from "@intgetion/kit/money";
+import { workHoursOverlap } from "@intgetion/kit/tz";
 import {
   cefrLevelIndex,
   skillLevelIndex,

@@ -1,4 +1,4 @@
-import { REQUEST_ID_HEADER } from "@/lib/request-id";
+import { REQUEST_ID_HEADER } from "@intgetion/kit/request-id";
 
 /**
  * What a failed auth request means for the person (D606). `code` is a key

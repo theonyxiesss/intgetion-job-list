@@ -7,7 +7,7 @@ import {
   timeZoneOffsetMinutes,
   workHoursOverlap,
   type WorkHoursOverlapInput,
-} from "./tz";
+} from "@intgetion/kit/tz";
 
 const MON_2026_01_12 = new Date("2026-01-12T00:00:00Z"); // Monday
 const MON_2026_03_09 = new Date("2026-03-09T00:00:00Z"); // US on DST, EU not yet

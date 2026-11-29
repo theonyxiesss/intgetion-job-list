@@ -1,7 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { ListingCard } from "@/components/ui/listing-card";
-import { intlLocale } from "@/i18n/locale";
+import { intlLocale } from "@intgetion/kit/locale";
 import type { PublicEvent } from "../service";
 import { eventDateRange } from "../service";
 import { isoDay } from "../service/format";

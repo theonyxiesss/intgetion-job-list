@@ -7,7 +7,7 @@ import {
   users,
 } from "@/db/schema";
 import type { NotificationChannel, NotificationType } from "../lib/catalog";
-import { toAppLocale } from "@/i18n/locale";
+import { toAppLocale } from "@intgetion/kit/locale";
 import type { AppLocale } from "@/i18n/routing";
 
 type Database = ReturnType<typeof getDb>;

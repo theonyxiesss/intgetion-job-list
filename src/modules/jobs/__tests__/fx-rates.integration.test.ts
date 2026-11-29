@@ -1,7 +1,7 @@
 import { sql } from "drizzle-orm";
 import { afterAll, describe, expect, it } from "vitest";
 import { getDb } from "@/db/client";
-import { compareSalaries, USD, type FxRate } from "@/lib/money";
+import { compareSalaries, USD, type FxRate } from "@intgetion/kit/money";
 import { refreshFxRates } from "../service/fx-rates";
 
 if (!process.env.DATABASE_URL) {

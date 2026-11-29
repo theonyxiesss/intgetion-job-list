@@ -1,11 +1,11 @@
 import { getTranslations } from "next-intl/server";
 import { sectorsForCard } from "@/config/markers";
-import { formatMoneyDto } from "@/lib/money";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { Badge } from "@/components/ui/badge";
 import { CompanyMarkFor } from "@/components/ui/company-mark";
 import { JobCard } from "@/components/ui/job-card";
 import type { searchJobs } from "../service";
-import { intlLocale } from "@/i18n/locale";
 import { publicJobText } from "@/lib/public-job-text";
 import { markdownToPlain } from "@/lib/rich-text";
 

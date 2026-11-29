@@ -1,7 +1,7 @@
-import { renderEmailLayout } from "@/lib/email-html";
+import { renderEmailLayout } from "@intgetion/kit/email-html";
+import { toAppLocale } from "@intgetion/kit/locale";
 import type { AppLocale } from "@/i18n/routing";
 import { siteUrl } from "@/lib/supabase/env";
-import { toAppLocale } from "@/i18n/locale";
 import { messagesFor } from "@/i18n/messages";
 
 export type AuthEmailKind =

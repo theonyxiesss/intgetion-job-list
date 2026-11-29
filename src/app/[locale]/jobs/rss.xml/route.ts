@@ -3,11 +3,11 @@ import { hasLocale } from "next-intl";
 import { canSyndicateJob } from "@/config/import-sources";
 import { routing } from "@/i18n/routing";
 import { notFound, toErrorResponse } from "@/lib/http";
-import { formatMoneyDto } from "@/lib/money";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { jobSearchQuery } from "@/modules/jobs/schemas/search";
 import { searchJobs } from "@/modules/jobs/service";
 import { buildRss } from "@/modules/jobs/service/rss";
-import { intlLocale } from "@/i18n/locale";
 
 const FEED_SIZE = 50;
 

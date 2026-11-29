@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { HttpError, unauthenticated } from "@/lib/http";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 import {
   patchSharedProfile,
   readSharedProfile,

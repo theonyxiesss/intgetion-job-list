@@ -3,7 +3,7 @@ import { HttpError, toErrorResponse } from "@/lib/http";
 import { reportWarning } from "@/lib/logger";
 import { enforceRateLimit } from "@/lib/rate-limit";
 import { clientIp } from "@/lib/request-ip";
-import { REQUEST_ID_HEADER } from "@/lib/request-id";
+import { REQUEST_ID_HEADER } from "@intgetion/kit/request-id";
 import { isAuthOutageStatus } from "@/lib/supabase/auth-health";
 import { siteUrl } from "@/lib/supabase/env";
 import { createSupabaseServerClient } from "@/lib/supabase/server";

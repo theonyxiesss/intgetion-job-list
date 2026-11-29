@@ -3,7 +3,8 @@ import { z } from "zod";
 import { EVENT_KINDS, EVENT_TOPICS } from "@/config/events";
 import { EMPLOYMENT_TYPES } from "@/config/markers";
 import { HttpError } from "@/lib/http";
-import type { MoneyDto } from "@/lib/money";
+import { type MoneyDto } from "@intgetion/kit/money";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 import {
   JOB_LLM_FIELDS,
   PROFILE_LLM_FIELDS,
@@ -23,7 +24,6 @@ import {
   patchCandidateProfile,
 } from "@/modules/candidates/service";
 import { findEventsForPerson, getEventBySlug } from "@/modules/events/service";
-import { isValidTimeZone } from "@/lib/tz";
 import { hideJobInput } from "@/modules/feedback/schemas";
 import {
   getHiddenSetsForViewer,

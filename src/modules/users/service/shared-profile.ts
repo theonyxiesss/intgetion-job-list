@@ -1,5 +1,5 @@
 import { logger } from "@/lib/logger";
-import { isValidTimeZone } from "@/lib/tz";
+import { isValidTimeZone } from "@intgetion/kit/tz";
 import * as repo from "../repo/shared-profile-repo";
 import type { SharedProfileInput } from "../schemas";
 

@@ -3,7 +3,7 @@ import { ADMIN_SESSION_COOKIE } from "@/admin/cookies";
 import { isAdminHost } from "@/admin/host";
 import { notFound, toErrorResponse, unauthenticated } from "@/lib/http";
 import { clientIp } from "@/lib/request-ip";
-import { REQUEST_ID_HEADER } from "@/lib/request-id";
+import { REQUEST_ID_HEADER } from "@intgetion/kit/request-id";
 import {
   readLiveSession,
   revokeSessionById,

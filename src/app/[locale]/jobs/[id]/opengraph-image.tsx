@@ -1,6 +1,7 @@
 import { ImageResponse } from "next/og";
 import { getTranslations } from "next-intl/server";
-import { formatMoneyDto } from "@/lib/money";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import { cachedJobForPublic } from "@/modules/public-cache";
 import {
   OG_COLORS,
@@ -9,7 +10,6 @@ import {
   OG_TEXT,
   ogJobCard,
 } from "@/modules/seo/og";
-import { intlLocale } from "@/i18n/locale";
 
 /** The picture shown when a job is shared (D297). */
 export const alt = OG_TEXT.alt;

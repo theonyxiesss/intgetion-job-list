@@ -4,7 +4,7 @@ import { isAdminHost } from "@/admin/host";
 import { bindSupabase } from "@/admin/supabase-request";
 import { notFound, toErrorResponse, unauthenticated } from "@/lib/http";
 import { clientIp } from "@/lib/request-ip";
-import { REQUEST_ID_HEADER } from "@/lib/request-id";
+import { REQUEST_ID_HEADER } from "@intgetion/kit/request-id";
 import {
   consoleMember,
   countryOf,

@@ -2,7 +2,7 @@ import { getTranslations } from "next-intl/server";
 import { ExternalLink } from "lucide-react";
 import { Icon } from "@/components/ui/icon";
 import { Link } from "@/i18n/navigation";
-import { formatMinor } from "@/lib/money";
+import { formatMinor } from "@intgetion/kit/money";
 import type { UgcRights } from "@/config/ugc";
 import type { WorkspaceParticipant } from "../service/workspace";
 import { UgcAction } from "./action";

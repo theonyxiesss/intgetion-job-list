@@ -2,11 +2,11 @@ import { getTranslations } from "next-intl/server";
 import { Badge } from "@/components/ui/badge";
 import { CompanyMarkFor } from "@/components/ui/company-mark";
 import { JobCard } from "@/components/ui/job-card";
-import { formatMoneyDto } from "@/lib/money";
+import { formatMoneyDto } from "@intgetion/kit/money";
+import { intlLocale } from "@intgetion/kit/locale";
 import type { MatchCard } from "../service";
 import { DismissButton, type DismissText } from "./dismiss-button";
 import { ExplainLines } from "./explain-lines";
-import { intlLocale } from "@/i18n/locale";
 
 export async function MatchCardView({
   card,

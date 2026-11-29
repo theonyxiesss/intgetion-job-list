@@ -1,14 +1,14 @@
 import { sql } from "drizzle-orm";
 import { getDb } from "@/db/client";
 import { logger } from "@/lib/logger";
-import type { TelegramSender } from "@/lib/telegram-bot";
+import type { TelegramSender } from "@intgetion/kit";
+import { toAppLocale } from "@intgetion/kit/locale";
 import {
   isNotificationType,
   resolveDelivery,
   type NotificationPreferenceRow,
 } from "../lib/catalog";
 import { telegramButtons, telegramText } from "./render";
-import { toAppLocale } from "@/i18n/locale";
 
 /** Notifications this old are not pushed any more (D237). */
 const MAX_AGE = "24 hours";

@@ -2,7 +2,7 @@ import { randomUUID } from "node:crypto";
 import { sql } from "drizzle-orm";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { getDb } from "@/db/client";
-import type { TelegramSender } from "@/lib/telegram-bot";
+import type { TelegramSender } from "@intgetion/kit";
 import type { CurrentUser } from "@/modules/auth/service";
 import { exportMyData } from "@/modules/privacy/service";
 import { runReminderDispatch } from "./service";
