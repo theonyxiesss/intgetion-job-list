@@ -3,7 +3,7 @@ import { z } from "zod";
 import { HttpError, notFound } from "@/lib/http";
 import { wrapUntrusted } from "@/lib/llm";
 import { logger } from "@/lib/logger";
-import { type TelegramSender } from "@intgetion/kit";
+import type { TelegramSender } from "@intgetion/kit";
 import { isValidTimeZone, localToUtc } from "@intgetion/kit/tz";
 import { messagesFor } from "@/i18n/messages";
 import { getOwnCandidate } from "@/modules/candidates/service";
