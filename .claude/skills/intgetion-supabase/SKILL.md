@@ -30,7 +30,7 @@ description: >-
 - TLS is verified with the bundled Supabase Root 2021 CA (`src/db/ssl.ts`, `src/db/supabase-root-2021-ca.pem`). Never `rejectUnauthorized: false`, never `sslmode=no-verify`.
 - Every public table has RLS on and forced, with no policies (deny-all). The browser never reads tables through PostgREST. Checks: `pnpm db:verify` and `src/db/rls.integration.test.ts`.
 - Auth uses `@supabase/ssr` in `src/lib/supabase/` (`server.ts`, `proxy.ts`, `session-*`). `sb-*` cookies last 400 days and are HttpOnly (D314); one refresh per process (D398). Read `docs/how-it-works/auth.md` before changing any of it.
-- Service role (`SUPABASE_SERVICE_ROLE_KEY`, `src/lib/supabase/admin.ts`) is server-only: Auth admin calls and Storage (company logos, `src/modules/companies/service/storage.ts`). It never goes into a `NEXT_PUBLIC_*` variable or a client component.
+- Service role (`SUPABASE_SERVICE_ROLE_KEY`, `src/lib/supabase/admin.ts`) is server-only: Auth admin calls and Storage (company logos, the `uploadLogo`/`downloadLogo` ports in `src/modules/wiring/companies.ts`). It never goes into a `NEXT_PUBLIC_*` variable or a client component.
 - Other modules reach the database only through `src/modules/<m>/service/index.ts`.
 
 ## Writing a migration
