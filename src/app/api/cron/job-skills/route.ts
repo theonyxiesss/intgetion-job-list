@@ -1,6 +1,6 @@
 import { timingSafeEqual } from "node:crypto";
 import { notFound, toErrorResponse } from "@/lib/http";
-import { backfillJobSkills } from "@/modules/taxonomy/service";
+import { backfillJobSkills } from "@/modules/taxonomy/service/backfill-job-skills";
 
 export const dynamic = "force-dynamic";
 

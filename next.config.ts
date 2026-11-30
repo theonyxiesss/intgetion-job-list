@@ -7,7 +7,7 @@ const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1", "admin.localhost"],
   poweredByHeader: false,
-  transpilePackages: ["@intgetion/kit"],
+  transpilePackages: ["@intgetion/kit", "@intgetion/taxonomy"],
   async headers() {
     return [
       { source: "/:path*", headers: staticSecurityHeaders },

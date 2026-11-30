@@ -11,7 +11,7 @@ import {
   PERKS,
   SECTOR_GROUPS,
   SENIORITY_LEVELS,
-} from "@/config/markers";
+} from "@intgetion/taxonomy/catalog";
 import { Button } from "@/components/ui/button";
 import { Field, FieldGroup } from "@/components/ui/field";
 import { Icon } from "@/components/ui/icon";

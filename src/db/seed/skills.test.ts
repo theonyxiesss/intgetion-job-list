@@ -5,7 +5,7 @@ import {
   renderSkillsMigration,
   SKILL_CATALOG,
 } from "@/db/seed/skills";
-import { SKILL_CATEGORIES } from "../schemas";
+import { SKILL_CATEGORIES } from "@intgetion/taxonomy/catalog";
 
 function normalizeNewlines(value: string): string {
   return value.replaceAll("\r\n", "\n");

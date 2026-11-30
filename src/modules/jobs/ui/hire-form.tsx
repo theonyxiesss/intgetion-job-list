@@ -4,7 +4,7 @@ import { Send } from "lucide-react";
 import Image from "next/image";
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { HIRE_REGION_KEYS, HIRE_REGIONS } from "@/config/hire-regions";
-import { EMPLOYMENT_TYPES, JOB_CATEGORIES } from "@/config/markers";
+import { EMPLOYMENT_TYPES, JOB_CATEGORIES } from "@intgetion/taxonomy/catalog";
 import { Button } from "@/components/ui/button";
 import { Field, FieldGroup } from "@/components/ui/field";
 import { Icon } from "@/components/ui/icon";
