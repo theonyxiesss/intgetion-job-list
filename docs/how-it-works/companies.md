@@ -14,15 +14,13 @@
 
 ## Главные файлы
 
-| Что                | Где                                                                                             |
-| ------------------ | ----------------------------------------------------------------------------------------------- |
-| Вход               | `src/modules/companies/service/index.ts`                                                        |
-| Компания и команда | `service/company-service.ts`, `repo/company-repo.ts`                                            |
-| Логотип            | `service/logo-service.ts`, `service/storage.ts`                                                 |
-| Проверка           | `service/verification-service.ts`, `service/verification-rules.ts`, `repo/verification-repo.ts` |
-| Дубли              | `service/duplicate.ts`                                                                          |
-| Заявка на задачу   | `service/engagement-brief.ts`, разбор — `engagement-brief.ts`                                   |
-| Интерфейс          | `ui/company-form.tsx`, `ui/employer-company-switcher.tsx`, `ui/team-seats.tsx`                  |
+| Что                | Где                                                                                                                              |
+| ------------------ | -------------------------------------------------------------------------------------------------------------------------------- |
+| Вход               | `src/modules/companies/service/index.ts` — реэкспорт `@intgetion/companies` (v0.1.3) и `wireCompanies()`                         |
+| Порты              | `src/modules/wiring/companies.ts`: аудит, лимиты, уведомления, очередь модерации, загрузка и чтение логотипов (Supabase Storage) |
+| Логика модуля      | репозиторий `theonyxiesss/intgetion-companies`: сервисы, репозитории, проверка, дубли, заявки; в платформе не править            |
+| Клиентские подпути | `src/lib/company-mark.ts`, `engagement-brief.ts`, `src/config/free-email-domains.ts` — реэкспорт чистых подпутей модуля          |
+| Интерфейс          | `ui/company-form.tsx`, `ui/employer-company-switcher.tsx`, `ui/team-seats.tsx`                                                   |
 
 ## Таблицы и миграции
 
@@ -32,7 +30,7 @@
 | `company_verifications`                                                 | `0014_company_verifications.sql`                                       |
 | `engagement_briefs`                                                     | `0048_engagement_briefs.sql` — по MISSION_LOG на облако не применялась |
 
-Схема: `src/db/schema/companies.ts`, `verifications.ts`, `engagement.ts`.
+Схема: `src/db/schema/companies.ts` (таблицы модуля из `@intgetion/companies/db` и платформенная `moderation_queue`), `verifications.ts`, `engagement.ts` — реэкспорт `@intgetion/companies/db`.
 
 ## Маршруты и страницы
 

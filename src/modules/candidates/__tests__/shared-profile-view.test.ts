@@ -88,9 +88,12 @@ describe("the candidate profile reads only the shared profile (D508, D509)", () 
     expect(read("src/modules/admin-console/people-repo.ts")).not.toContain(
       "p.full_name",
     );
-    expect(read("src/modules/companies/repo/company-repo.ts")).toContain(
-      "up.display_name as full_name",
-    );
+    expect(
+      read(
+        // Companies moved to @intgetion/companies; check the installed module source.
+        "node_modules/@intgetion/companies/src/modules/companies/repo/company-repo.ts",
+      ),
+    ).toContain("up.display_name as full_name");
     for (const path of [
       "src/modules/notifications/service/morning-briefs.ts",
       "src/modules/notifications/service/briefs-admin.ts",

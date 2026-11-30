@@ -1,3 +1,13 @@
+/**
+ * Companies now lives in @intgetion/companies. This file re-exports its
+ * server-only root, so `@/modules/companies/service` imports keep working,
+ * and registers the platform ports on import (see
+ * src/modules/wiring/companies.ts).
+ */
+import { wireCompanies } from "@/modules/wiring/companies";
+
+wireCompanies();
+
 export {
   addCompanyMember,
   listCompanyMembers,
@@ -16,18 +26,14 @@ export {
   removeCompanyMember,
   setCompanyLogo,
   setOwnCompanyAgentBriefs,
-} from "./company-service";
-export type { CompanyRow, CompanySummary } from "./company-service";
-export {
   convertLogo,
   LOGO_MAX_BYTES,
   MemoryLogoStorage,
   storeLogo,
-} from "./logo-service";
-export type { LogoStorage } from "./logo-service";
-export { SupabaseLogoStorage } from "./storage";
-export { isPossibleDuplicate } from "./duplicate";
-export {
+  PortLogoStorage,
+  // The logo route still names the old Supabase class; the ports carry it now.
+  PortLogoStorage as SupabaseLogoStorage,
+  isPossibleDuplicate,
   approveCompanyVerification,
   notifyVerificationDecided,
   confirmVerification,
@@ -35,28 +41,26 @@ export {
   refreshTrustedFlags,
   requestVerification,
   submitIfReady,
-} from "./verification-service";
-export type {
-  TxtResolver,
-  VerificationMailer,
-  VerificationStateDto,
-} from "./verification-service";
-export {
   isMissingEngagementTable,
   limitEngagementBrief,
   listEngagementBriefs,
   saveEngagementBrief,
-} from "./engagement-brief";
-export type { EngagementBriefRow } from "./engagement-brief";
-export { parseEngagementBrief, normalizeReply } from "../engagement-brief";
-export type {
-  EngagementBrief,
-  EngagementBriefInput,
-} from "../engagement-brief";
-export {
+  parseEngagementBrief,
+  normalizeReply,
   belongsToDomain,
   deservesTrusted,
   requisitesComplete,
   txtHasToken,
   verificationTarget,
-} from "./verification-rules";
+} from "@intgetion/companies";
+export type {
+  CompanyRow,
+  CompanySummary,
+  LogoStorage,
+  TxtResolver,
+  VerificationMailer,
+  VerificationStateDto,
+  EngagementBriefRow,
+  EngagementBrief,
+  EngagementBriefInput,
+} from "@intgetion/companies";
