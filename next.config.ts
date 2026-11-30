@@ -10,6 +10,7 @@ const nextConfig: NextConfig = {
   transpilePackages: [
     "@intgetion/billing",
     "@intgetion/companies",
+    "@intgetion/contacts",
     "@intgetion/kit",
     "@intgetion/taxonomy",
     "@intgetion/users",
