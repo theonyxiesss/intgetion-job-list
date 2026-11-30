@@ -10,7 +10,7 @@ overrides:
   '@intgetion/billing': github:theonyxiesss/intgetion-billing#v0.2.1
   '@intgetion/users': github:theonyxiesss/intgetion-users#v0.1.2
   '@intgetion/companies': github:theonyxiesss/intgetion-companies#v0.1.3
-  '@intgetion/contacts': github:theonyxiesss/intgetion-contacts#v0.1.1
+  '@intgetion/contacts': github:theonyxiesss/intgetion-contacts#v0.1.2
   '@intgetion/candidates': github:theonyxiesss/intgetion-candidates#v0.1.2
   '@intgetion/jobs': github:theonyxiesss/intgetion-jobs#v0.1.4
   '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.2
@@ -30,6 +30,9 @@ importers:
       '@intgetion/companies':
         specifier: github:theonyxiesss/intgetion-companies#v0.1.3
         version: https://codeload.github.com/theonyxiesss/intgetion-companies/tar.gz/3444fff56fc1937c796465cafb8711631375809b(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
+      '@intgetion/contacts':
+        specifier: github:theonyxiesss/intgetion-contacts#v0.1.2
+        version: https://codeload.github.com/theonyxiesss/intgetion-contacts/tar.gz/5fca5c85b81bee4d0e74fb13a43add9d7087eb2c(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
       '@intgetion/kit':
         specifier: github:theonyxiesss/intgetion-kit#v0.4.2
         version: https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/f124cce1acbfb2a2d505c73e8dca757b91dd3343(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
@@ -828,6 +831,11 @@ packages:
   '@intgetion/companies@https://codeload.github.com/theonyxiesss/intgetion-companies/tar.gz/3444fff56fc1937c796465cafb8711631375809b':
     resolution: {gitHosted: true, integrity: sha512-kDAiQBYRRxhMESLIVnDYrRDhyE2Cc64/6+1efS3mMHIdILcXIVTZU7uI6cnNhipzRquQV1/uLhib4DpR+WZvyw==, tarball: https://codeload.github.com/theonyxiesss/intgetion-companies/tar.gz/3444fff56fc1937c796465cafb8711631375809b}
     version: 0.1.3
+    engines: {node: '>=22'}
+
+  '@intgetion/contacts@https://codeload.github.com/theonyxiesss/intgetion-contacts/tar.gz/5fca5c85b81bee4d0e74fb13a43add9d7087eb2c':
+    resolution: {gitHosted: true, integrity: sha512-MRmrLp8wISY9H8AunyFgBPs8cLJg4uh7IR9kHzML0eThFA3QWMvgHBjGL1rOxvp+bfjgVkp8jHT4Zs/MK+Wy+Q==, tarball: https://codeload.github.com/theonyxiesss/intgetion-contacts/tar.gz/5fca5c85b81bee4d0e74fb13a43add9d7087eb2c}
+    version: 0.1.2
     engines: {node: '>=22'}
 
   '@intgetion/kit@https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/f124cce1acbfb2a2d505c73e8dca757b91dd3343':
@@ -6239,6 +6247,46 @@ snapshots:
       - '@tidbcloud/serverless'
       - '@types/better-sqlite3'
       - '@types/node'
+      - '@types/pg'
+      - '@types/sql.js'
+      - '@upstash/redis'
+      - '@vercel/postgres'
+      - '@xata.io/client'
+      - better-sqlite3
+      - bun-types
+      - expo-sqlite
+      - gel
+      - knex
+      - kysely
+      - mysql2
+      - next
+      - pg
+      - prisma
+      - sql.js
+      - sqlite3
+
+  '@intgetion/contacts@https://codeload.github.com/theonyxiesss/intgetion-contacts/tar.gz/5fca5c85b81bee4d0e74fb13a43add9d7087eb2c(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)':
+    dependencies:
+      '@intgetion/kit': https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/f124cce1acbfb2a2d505c73e8dca757b91dd3343(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
+      drizzle-orm: 0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9)
+      pino: 10.4.0
+      postgres: 3.4.9
+      tsx: 4.23.15
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@aws-sdk/client-rds-data'
+      - '@cloudflare/workers-types'
+      - '@electric-sql/pglite'
+      - '@libsql/client'
+      - '@libsql/client-wasm'
+      - '@neondatabase/serverless'
+      - '@netlify/db'
+      - '@op-engineering/op-sqlite'
+      - '@opentelemetry/api'
+      - '@planetscale/database'
+      - '@prisma/client'
+      - '@tidbcloud/serverless'
+      - '@types/better-sqlite3'
       - '@types/pg'
       - '@types/sql.js'
       - '@upstash/redis'

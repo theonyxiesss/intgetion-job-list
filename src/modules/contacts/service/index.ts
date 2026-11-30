@@ -1,14 +1,6 @@
 /**
- * Public service surface.
- * Other modules may import only this file, never this module's repo.
- * Reads and writes of candidate_contacts go through this service (D16).
+ * Public service surface, provided by the @intgetion/contacts package.
+ * Other modules import this shim, never the package internals.
+ * The module has no ports.
  */
-export type { ContactsDto } from "../api/dto";
-export { CONTACTS_DTO_KEYS } from "../api/dto";
-export { contactsInput } from "../schemas";
-export type { ContactsInput } from "../schemas";
-export {
-  findContactEmail,
-  getOwnContacts,
-  saveContacts,
-} from "./contacts-service";
+export * from "@intgetion/contacts";

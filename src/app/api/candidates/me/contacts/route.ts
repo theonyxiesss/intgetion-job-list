@@ -33,7 +33,9 @@ export async function PUT(request: Request) {
     if (!profile) throw notFound();
     const { score } = scoreStoredProfile(profile, input.email);
     const saved = await getDb().transaction(async (tx) => {
-      const row = await saveContacts(user.id, input, tx);
+      // Same postgres.js client; the package types its conn as the kit drizzle db.
+      const conn = tx as unknown as Parameters<typeof saveContacts>[2];
+      const row = await saveContacts(user.id, input, conn);
       await storeCompleteness(user.id, score, tx);
       return row;
     });
