@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   transpilePackages: [
     "@intgetion/billing",
+    "@intgetion/candidates",
     "@intgetion/companies",
     "@intgetion/contacts",
     "@intgetion/kit",
