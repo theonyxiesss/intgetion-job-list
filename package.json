@@ -33,6 +33,7 @@
     "@hookform/resolvers": "^5.9.1",
     "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.2",
     "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.2",
+    "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.2",
     "@modelcontextprotocol/server": "2.3.1",
     "@reown/appkit": "1.8.19",
     "@supabase/ssr": "^0.12.7",

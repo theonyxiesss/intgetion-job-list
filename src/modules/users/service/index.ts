@@ -1,7 +1,12 @@
 /**
- * Public service surface.
- * Other modules may import only this file, never this module's repo.
+ * Users now lives in @intgetion/users. This file re-exports its server-only
+ * root, so `@/modules/users/service` imports keep working, and registers the
+ * platform ports on import (see src/modules/wiring/users.ts).
  */
+import { wireUsers } from "@/modules/wiring/users";
+
+wireUsers();
+
 export {
   EMPTY_PROFILE,
   exportSharedProfile,
@@ -12,8 +17,6 @@ export {
   writeSharedFacts,
   applySharedPatch,
   patchSharedProfile,
-} from "./shared-profile";
-export {
   WALLET_ERRORS,
   WALLET_STATEMENT,
   disconnectAccountWallet,
@@ -21,18 +24,16 @@ export {
   readAccountWallet,
   verifyAccountWalletSignature,
   walletChangeImpact,
-  type AccountWallet,
-  type WalletImpact,
-} from "./wallet";
-export {
   SHARED_LANGUAGE_LEVELS,
   sharedProfileInput,
-  type SharedProfileInput,
-} from "../schemas";
+} from "@intgetion/users";
 export type {
+  AccountWallet,
+  WalletImpact,
+  SharedProfileInput,
   NoteMode,
   SharedFacts,
   SharedLanguage,
   SharedProfile,
   SharedPatch,
-} from "./shared-profile";
+} from "@intgetion/users";
