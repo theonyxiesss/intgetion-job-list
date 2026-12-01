@@ -34,6 +34,7 @@
     "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
     "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.3",
     "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.2",
+    "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
     "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.2",
     "@intgetion/taxonomy": "github:theonyxiesss/intgetion-taxonomy#v0.3.2",
     "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.2",
@@ -89,8 +90,9 @@
       "@intgetion/users": "github:theonyxiesss/intgetion-users#v0.1.2",
       "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.3",
       "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.2",
+      "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
       "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
-      "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.4",
+      "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
       "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.2",
       "@intgetion/ingestion": "github:theonyxiesss/intgetion-ingestion#v0.2.1",
       "@intgetion/matching": "github:theonyxiesss/intgetion-matching#v0.2.1"

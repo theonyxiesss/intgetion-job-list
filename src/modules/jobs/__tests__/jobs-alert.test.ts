@@ -405,7 +405,10 @@ describe("jobs alert send", () => {
 
 describe("jobs alert stays off the publish path", () => {
   it("status changes do not mention the channel sender", () => {
-    const root = resolve(process.cwd(), "src/modules/jobs");
+    const root = resolve(
+      process.cwd(),
+      "node_modules/@intgetion/jobs/src/modules/jobs",
+    );
     for (const file of [
       "service/notify-job.ts",
       "service/status-machine.ts",
