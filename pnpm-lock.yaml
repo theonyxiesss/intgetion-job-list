@@ -13,7 +13,7 @@ overrides:
   '@intgetion/contacts': github:theonyxiesss/intgetion-contacts#v0.1.2
   '@intgetion/jobs': github:theonyxiesss/intgetion-jobs#v0.1.5
   '@intgetion/candidates': github:theonyxiesss/intgetion-candidates#v0.1.2
-  '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.2
+  '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.3
   '@intgetion/ingestion': github:theonyxiesss/intgetion-ingestion#v0.2.1
   '@intgetion/matching': github:theonyxiesss/intgetion-matching#v0.2.1
 
@@ -27,6 +27,9 @@ importers:
       '@hookform/resolvers':
         specifier: ^5.9.1
         version: 5.9.1(@standard-schema/spec@1.1.0)(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.7)
+      '@intgetion/applications':
+        specifier: github:theonyxiesss/intgetion-applications#v0.1.3
+        version: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
       '@intgetion/candidates':
         specifier: github:theonyxiesss/intgetion-candidates#v0.1.2
         version: https://codeload.github.com/theonyxiesss/intgetion-candidates/tar.gz/8100b23db05c71200cfdc048f364e76f985b9202(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
@@ -829,8 +832,13 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d':
+    resolution: {gitHosted: true, integrity: sha512-FE5wa0GN1DesGG5xXGGBAbNPTpbkqPMQ53XEn838j+qeH33a/EJSc/R2N8SZf1NDTQuZU/1UvqwIJThzzi/xrQ==, tarball: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d}
+    version: 0.1.3
+    engines: {node: '>=22'}
+
   '@intgetion/billing@https://codeload.github.com/theonyxiesss/intgetion-billing/tar.gz/a0a7f8f1eda188d9809542a012eda71155df34a0':
-    resolution: {gitHosted: true, integrity: sha512-JPCOAyuW3fjvyx+ELWTp9yAo5T2mo6QPvAeMaccqhtp+DRTEEgmexQyhkkSBDbIft8bMQxXRKXKg13d7PDcwrw==, tarball: https://codeload.github.com/theonyxiesss/intgetion-billing/tar.gz/a0a7f8f1eda188d9809542a012eda71155df34a0}
+    resolution: {gitHosted: true, tarball: https://codeload.github.com/theonyxiesss/intgetion-billing/tar.gz/a0a7f8f1eda188d9809542a012eda71155df34a0}
     version: 0.2.1
     engines: {node: '>=22'}
 
@@ -6194,6 +6202,49 @@ snapshots:
 
   '@img/sharp-win32-x64@0.35.5':
     optional: true
+
+  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)':
+    dependencies:
+      '@intgetion/candidates': https://codeload.github.com/theonyxiesss/intgetion-candidates/tar.gz/8100b23db05c71200cfdc048f364e76f985b9202(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
+      '@intgetion/companies': https://codeload.github.com/theonyxiesss/intgetion-companies/tar.gz/3444fff56fc1937c796465cafb8711631375809b(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
+      '@intgetion/kit': https://codeload.github.com/theonyxiesss/intgetion-kit/tar.gz/f124cce1acbfb2a2d505c73e8dca757b91dd3343(drizzle-orm@0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9))(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pino@10.4.0)(postgres@3.4.9)
+      drizzle-orm: 0.45.3(@types/pg@8.23.1)(pg@8.23.1)(postgres@3.4.9)
+      pino: 10.4.0
+      postgres: 3.4.9
+      tsx: 4.23.15
+      zod: 4.6.7
+    transitivePeerDependencies:
+      - '@aws-sdk/client-rds-data'
+      - '@cloudflare/workers-types'
+      - '@electric-sql/pglite'
+      - '@libsql/client'
+      - '@libsql/client-wasm'
+      - '@neondatabase/serverless'
+      - '@netlify/db'
+      - '@op-engineering/op-sqlite'
+      - '@opentelemetry/api'
+      - '@planetscale/database'
+      - '@prisma/client'
+      - '@tidbcloud/serverless'
+      - '@types/better-sqlite3'
+      - '@types/node'
+      - '@types/pg'
+      - '@types/sql.js'
+      - '@upstash/redis'
+      - '@vercel/postgres'
+      - '@xata.io/client'
+      - better-sqlite3
+      - bun-types
+      - expo-sqlite
+      - gel
+      - knex
+      - kysely
+      - mysql2
+      - next
+      - pg
+      - prisma
+      - sql.js
+      - sqlite3
 
   '@intgetion/billing@https://codeload.github.com/theonyxiesss/intgetion-billing/tar.gz/a0a7f8f1eda188d9809542a012eda71155df34a0(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)(typescript@5.9.3)':
     dependencies:

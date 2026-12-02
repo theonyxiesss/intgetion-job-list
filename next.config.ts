@@ -8,6 +8,7 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: ["127.0.0.1", "admin.localhost"],
   poweredByHeader: false,
   transpilePackages: [
+    "@intgetion/applications",
     "@intgetion/billing",
     "@intgetion/candidates",
     "@intgetion/companies",
