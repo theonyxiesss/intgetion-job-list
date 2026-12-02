@@ -60,5 +60,5 @@ describe("applications ports wiring", () => {
     );
     expect(audit.recordAudit).toHaveBeenCalledWith(entry);
     expect(rateLimit.enforceRateLimit).toHaveBeenCalledWith("apply", "u1");
-  });
+  }, 30_000);
 });

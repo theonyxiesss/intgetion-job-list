@@ -13,7 +13,7 @@ overrides:
   '@intgetion/contacts': github:theonyxiesss/intgetion-contacts#v0.1.2
   '@intgetion/jobs': github:theonyxiesss/intgetion-jobs#v0.1.5
   '@intgetion/candidates': github:theonyxiesss/intgetion-candidates#v0.1.2
-  '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.3
+  '@intgetion/applications': github:theonyxiesss/intgetion-applications#v0.1.4
   '@intgetion/ingestion': github:theonyxiesss/intgetion-ingestion#v0.2.1
   '@intgetion/matching': github:theonyxiesss/intgetion-matching#v0.2.1
 
@@ -28,8 +28,8 @@ importers:
         specifier: ^5.9.1
         version: 5.9.1(@standard-schema/spec@1.1.0)(react-hook-form@7.89.0(@types/react@19.3.0)(react@19.2.8))(zod@4.6.7)
       '@intgetion/applications':
-        specifier: github:theonyxiesss/intgetion-applications#v0.1.3
-        version: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
+        specifier: github:theonyxiesss/intgetion-applications#v0.1.4
+        version: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/08a6f00bb79811f42978f4dcf2f837b0965c2400(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
       '@intgetion/candidates':
         specifier: github:theonyxiesss/intgetion-candidates#v0.1.2
         version: https://codeload.github.com/theonyxiesss/intgetion-candidates/tar.gz/8100b23db05c71200cfdc048f364e76f985b9202(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
@@ -832,9 +832,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d':
-    resolution: {gitHosted: true, integrity: sha512-FE5wa0GN1DesGG5xXGGBAbNPTpbkqPMQ53XEn838j+qeH33a/EJSc/R2N8SZf1NDTQuZU/1UvqwIJThzzi/xrQ==, tarball: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d}
-    version: 0.1.3
+  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/08a6f00bb79811f42978f4dcf2f837b0965c2400':
+    resolution: {gitHosted: true, integrity: sha512-3a3Lo4pGcxLItbPQO+fkQelIHhRO6jn6OO+BgerNKtDe17EtfVLvlVc+T1OdCDJuOMRntb4rt7RvWl8UAVh0mA==, tarball: https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/08a6f00bb79811f42978f4dcf2f837b0965c2400}
+    version: 0.1.4
     engines: {node: '>=22'}
 
   '@intgetion/billing@https://codeload.github.com/theonyxiesss/intgetion-billing/tar.gz/a0a7f8f1eda188d9809542a012eda71155df34a0':
@@ -6203,7 +6203,7 @@ snapshots:
   '@img/sharp-win32-x64@0.35.5':
     optional: true
 
-  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/a4d3863ddb1b1d3c5dc16607ff966be8d18a699d(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)':
+  '@intgetion/applications@https://codeload.github.com/theonyxiesss/intgetion-applications/tar.gz/08a6f00bb79811f42978f4dcf2f837b0965c2400(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)':
     dependencies:
       '@intgetion/candidates': https://codeload.github.com/theonyxiesss/intgetion-candidates/tar.gz/8100b23db05c71200cfdc048f364e76f985b9202(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
       '@intgetion/companies': https://codeload.github.com/theonyxiesss/intgetion-companies/tar.gz/3444fff56fc1937c796465cafb8711631375809b(@types/node@24.19.1)(@types/pg@8.23.1)(next@16.3.8(@babel/core@7.29.7)(@playwright/test@1.63.0)(@types/node@24.19.1)(react-dom@19.2.8(react@19.2.8))(react@19.2.8))(pg@8.23.1)
