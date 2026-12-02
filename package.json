@@ -31,6 +31,7 @@
   "dependencies": {
     "@assistant-ui/react": "^0.15.31",
     "@hookform/resolvers": "^5.9.1",
+    "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.4",
     "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
     "@intgetion/companies": "github:theonyxiesss/intgetion-companies#v0.1.3",
     "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.2",
@@ -92,7 +93,7 @@
       "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.2",
       "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
       "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
-      "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.2",
+      "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.4",
       "@intgetion/ingestion": "github:theonyxiesss/intgetion-ingestion#v0.2.1",
       "@intgetion/matching": "github:theonyxiesss/intgetion-matching#v0.2.1"
     }

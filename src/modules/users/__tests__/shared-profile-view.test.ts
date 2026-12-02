@@ -8,9 +8,11 @@ describe("the shared profile is the source of name and zone (D508, D509)", () =>
   it("reads the name and zone from the shared profile in every other place", () => {
     const read = (path: string) =>
       readFileSync(join(process.cwd(), path), "utf8");
-    expect(read("src/modules/applications/repo/applications.ts")).toContain(
-      "const sharedName = userProfiles.displayName;",
-    );
+    expect(
+      read(
+        "node_modules/@intgetion/applications/src/modules/applications/repo/applications.ts",
+      ),
+    ).toContain("const sharedName = userProfiles.displayName;");
     expect(
       read(
         // Candidates moved to @intgetion/candidates; check the installed module source.

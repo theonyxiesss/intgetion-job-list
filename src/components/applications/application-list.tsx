@@ -6,7 +6,7 @@ import { Link, useRouter } from "@/i18n/navigation";
 import { StatusBadge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { navForward } from "@/components/ui/page-transition";
-import type { ApplicationStatus } from "@/modules/applications/service";
+import type { ApplicationStatus } from "@intgetion/applications/status";
 
 export type ApplicationListItem = {
   id: string;
