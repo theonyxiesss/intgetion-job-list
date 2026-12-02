@@ -92,7 +92,6 @@
       "@intgetion/contacts": "github:theonyxiesss/intgetion-contacts#v0.1.2",
       "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
       "@intgetion/candidates": "github:theonyxiesss/intgetion-candidates#v0.1.2",
-      "@intgetion/jobs": "github:theonyxiesss/intgetion-jobs#v0.1.5",
       "@intgetion/applications": "github:theonyxiesss/intgetion-applications#v0.1.2",
       "@intgetion/ingestion": "github:theonyxiesss/intgetion-ingestion#v0.2.1",
       "@intgetion/matching": "github:theonyxiesss/intgetion-matching#v0.2.1"
