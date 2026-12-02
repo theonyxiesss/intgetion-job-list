@@ -12,6 +12,7 @@ const nextConfig: NextConfig = {
     "@intgetion/candidates",
     "@intgetion/companies",
     "@intgetion/contacts",
+    "@intgetion/jobs",
     "@intgetion/kit",
     "@intgetion/taxonomy",
     "@intgetion/users",

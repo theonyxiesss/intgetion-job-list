@@ -7,7 +7,7 @@ import { formatMoneyDto } from "@intgetion/kit/money";
 import { intlLocale } from "@intgetion/kit/locale";
 import { jobSearchQuery } from "@/modules/jobs/schemas/search";
 import { searchJobs } from "@/modules/jobs/service";
-import { buildRss } from "@/modules/jobs/service/rss";
+import { buildRss } from "@/modules/jobs/service";
 
 const FEED_SIZE = 50;
 

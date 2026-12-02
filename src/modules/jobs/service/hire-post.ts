@@ -12,10 +12,9 @@ import {
   socialProfileUrl,
   withHttpScheme,
   type HireInput,
-} from "../schemas/hire";
+} from "@intgetion/jobs/schemas/hire";
 import { noteSharedProfile } from "@/modules/users/service";
-import { createJob } from "../repo/jobs-repo";
-import { transitionOwnedJob } from "./notify-job";
+import { createJob, transitionOwnedJob } from "@intgetion/jobs";
 
 const posterRoles = ["owner", "admin", "recruiter"] as const;
 
